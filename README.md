@@ -22,7 +22,7 @@ Using data analytics and machine learning techniques, the project explores custo
 - Matplotlib and Seaborn
 - Plotly
 - Scikit-learn
-- Google Colab
+- Google Colab / Jupyter Notebook
 
 ## Methodology
 
@@ -76,18 +76,27 @@ The findings can help businesses prioritize customer retention, targeted promoti
 
 **Online Retail Dataset — UCI Machine Learning Repository**
 
-https://archive.ics.uci.edu/dataset/352/online+retail
+The original Excel dataset is included in this repository:
 
-The dataset is not included in this repository. Download the Excel file and place it in the `data` folder before running the notebook.
+`data/Online Retail.xlsx`
+
+Source: https://archive.ics.uci.edu/dataset/352/online+retail
+
+Dataset provided by the UCI Machine Learning Repository. Licensed under CC BY 4.0. Please refer to the original source for attribution and licence details.
 
 ## How to Run
 
 1. Clone or download this repository.
-2. Download the Online Retail dataset.
-3. Place `Online Retail.xlsx` inside the `data` folder.
-4. Install the required dependencies using:
+2. Make sure `Online Retail.xlsx` is inside the `data` folder.
+3. Install the required dependencies:
 
    `pip install -r requirements.txt`
 
-5. Open the notebook in Jupyter or Google Colab.
-6. Run the cells sequentially.
+4. Open `online_retail_customer_segmentation.ipynb` in Jupyter Notebook or Google Colab.
+5. Run the notebook cells sequentially.
+
+## About Me
+
+I'm a Computer Science student interested in Data Analytics, Machine Learning, and Artificial Intelligence.
+
+This project is part of my learning journey, where I applied Python and machine learning techniques to a real-world retail dataset.
